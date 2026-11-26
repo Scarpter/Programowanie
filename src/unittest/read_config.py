@@ -12,7 +12,3 @@ def read_config(path: str) -> dict[str, str]:
             result[key.strip()] = value.strip()
 
     return result
-
-if __name__ == '__name__':
-    result=read_config('temp.txt')
-    print(result)
