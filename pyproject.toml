@@ -7,7 +7,7 @@ name = 'Data Oriented Programming'
 version='0.1'
 desription = 'Examples for the programming course'
 requires-python = ">=3.11"
-dependencies= ["jupyter", "jupytext", "numpy", "pandas", "matplotlib"]
+dependencies= ["jupyter", "jupytext", "numpy", "pandas", "matplotlib", 'dvc', 'dvc-ssh']
 
 [tool.setuptools.packages.find]
 where = ["."]

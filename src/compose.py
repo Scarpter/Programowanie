@@ -23,3 +23,4 @@ metadata_df.columns = ['genus', 'subject_id', 'measurement_id']
 print(metadata_df.head())
 print(metadata_df.groupby(['genus', 'subject_id']).count())
 print(metadata_df[['genus','subject_id']].drop_duplicates().groupby('genus').count())
+
